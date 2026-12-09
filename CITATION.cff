@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "riemann-spectral-foundry: Spectral Obstructions, Off-Line Counterexamples, and Quantitative Outer Walls Around the Riemann Hypothesis"
+message: "If you use this software or preprint in your research, please cite it as below."
+type: software
+authors:
+  - alias: "macxman"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+keywords:
+  - riemann-hypothesis
+  - analytic-number-theory
+  - weil-explicit-formula
+  - random-matrix-theory
+  - debruijn-newman-constant
+  - davenport-heilbronn
+  - epstein-zeta
+  - li-criterion
+  - hilbert-polya

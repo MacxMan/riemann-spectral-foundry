@@ -1,0 +1,31 @@
+{
+  "name": "riemann-spectral-foundry",
+  "version": "1.0.0",
+  "description": "Zero-dependency computational analytic number theory & spectral obstruction foundry around the Riemann Hypothesis.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "verify": "node scripts/run_all.mjs",
+    "campaign1": "node src/campaign1_weil_euler_product_duality.mjs",
+    "campaign2": "node src/campaign2_gue_chaos_and_berry_wall.mjs",
+    "campaign3": "node src/campaign3_debruijn_newman_dyson_flow.mjs",
+    "campaign4": "node src/campaign4_offline_zeros_and_li_obstruction.mjs",
+    "campaign5": "node src/campaign5_hilbert_polya_spectral_synthesis.mjs"
+  },
+  "keywords": [
+    "riemann-hypothesis",
+    "analytic-number-theory",
+    "riemann-siegel",
+    "davenport-heilbronn",
+    "epstein-zeta",
+    "random-matrix-theory",
+    "gue",
+    "debruijn-newman",
+    "li-criterion",
+    "hilbert-polya"
+  ],
+  "author": "macxman",
+  "license": "MIT"
+}

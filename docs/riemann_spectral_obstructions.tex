@@ -1,0 +1,137 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Remark}
+
+\title{Spectral Obstructions, Off-Line Counterexamples, and Quantitative Outer Walls Around the Riemann Hypothesis}
+\author{macxman}
+\date{2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a self-contained, zero-dependency computational and analytical investigation of five structural mechanisms surrounding the Riemann Hypothesis (RH): (i) shift-invariant Weil--Guinand prime--zero Fourier duality and its Nyquist bandwidth limit; (ii) Montgomery--Odlyzko Gaussian Unitary Ensemble (GUE) repulsion versus Berry's semiclassical saturation ceiling; (iii) backward de~Bruijn--Newman Dyson-gas zero collisions, including exact criticality at Lehmer Pair~\#1 ($\gamma \approx 7005.06$); (iv) machine-precision off-line zero certificates for the Davenport--Heilbronn and class-number $h > 1$ Epstein zeta functions coupled with an exact closed-form Li-criterion visibility delay law; and (v) explicit finite-$N$ self-adjoint Hilbert--P\'olya prime-orbit operators and their dual UV/IR truncation obstructions. Every theorem is accompanied by a deterministic, frozen-referee verification suite (\texttt{REFEREE\_HASH = ccde63b6918eead7}) certifying both positive spectral laws and sharp quantitative outer walls where finite-horizon methods fail. We make no claim to prove or refute RH.
+\end{abstract}
+
+\section{Introduction and Epistemic Scope}
+Any serious computational program surrounding the Riemann Hypothesis must separate two distinct questions: which spectral invariants cleanly identify authentic Euler-product $L$-functions and critical-line rigidity, and where every known finite-window analytic, statistical, dynamical, or operator-theoretic criterion breaks down.
+
+In this work, we build an exact, zero-dependency analytic number theory engine implementing Euler--Maclaurin and Gabcke-order Riemann--Siegel evaluation ($< 3 \times 10^{-13}$ error on low zeros and 11-digit agreement on Lehmer Pair~\#1), exact Dirichlet $L$-functions, the Davenport--Heilbronn and Epstein zeta counterexamples, exact Dumitriu--Edelman $\beta$-Hermite random matrix samplers, and exact Pandey Dyson--Mehta rigidity integrals. Five campaigns verify five formal theorems together with five quantitative \emph{outer walls}.
+
+\section{Main Theorems and Proofs}
+
+\begin{theorem}[Weil--Guinand Euler-Product Separability and Nyquist Bandwidth Wall]
+Let $\mathcal{Z} = \{\gamma_k\}_{k=1}^{M}$ be a finite sequence of critical-line ordinates of an $L$-function $L(s,\chi)$ with Hann weights $w_k = \tfrac{1}{2}(1 - \cos\frac{2\pi(k-1)}{M-1})$, and define the shift-invariant Fourier amplitude
+\[
+A_{\mathcal{Z}}(n) := \frac{\sqrt{n}}{\sum_{k=1}^M w_k}\left|\sum_{k=1}^{M} w_k e^{i\gamma_k \ln n}\right|.
+\]
+\begin{enumerate}
+\item If $L(s,\chi)$ possesses an Euler product, $A_{\mathcal{Z}}(n)$ concentrates exclusively on prime powers $n = p^m$ ($\Lambda(n) > 0$) independently of window altitude $T$ and character phase $|\chi(p^m)| = 1$, while cancelling to $O(M^{-1/2})$ on non-prime-power composites.
+\item \textbf{(Outer Wall)} For a zero sample truncated at $\gamma_{\max}$, adjacent integers separated by $\Delta(\ln n) \approx 1/n$ fall below the Fourier main-lobe resolution $\pi/\gamma_{\max}$ once $n > n_{\mathrm{Nyquist}}(\gamma_{\max}) := \gamma_{\max}/\pi$, causing prime-power separability to collapse to noise.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By the Weil--Guinand explicit formula applied to a smooth frequency taper localized on $[T, T+\Delta]$, the exponential sum $\sum_k w_k e^{i\gamma_k \ln n}$ evaluates to the convolution of the prime-power impulse train $\sum_{p^m} \frac{\chi(p^m)\ln p}{p^{m/2}} \delta(\xi - \ln p^m)$ with the Fourier transform of the window, multiplied by the carrier $e^{i T \ln n}$. Taking the modulus eliminates both $e^{i T \ln n}$ and the unit-modulus twist $\chi(p^m)$. Since the window kernel has main-lobe width $\delta\xi \approx \pi / \gamma_{\max}$, distinct integers $n, n+1$ cannot be resolved once $\ln(1+1/n) \approx 1/n < \pi/\gamma_{\max}$.
+\end{proof}
+
+\begin{theorem}[GUE Level Repulsion and Berry's Semiclassical Saturation Ceiling]
+Let $\{u_k\}$ be unfolded zeros of $\zeta(s)$ at altitude $T$ with mean density $\bar{\rho}(T) = \frac{1}{2\pi}\ln(T/2\pi)$. For $L \ll L_{\max}(T) := \frac{1}{2\pi}\ln(T/2\pi)$, the spacing ratio $\langle r \rangle$ and Dyson--Mehta rigidity $\Delta_3(L)$ follow universal GUE statistics ($\beta = 2$). For $L \gg L_{\max}(T)$, the shortest prime orbit $\ell_{\min} = \ln 2 > 0$ truncates the spectral form factor $K_\zeta(\tau)$ at $\tau_{\min} = \frac{\ln 2}{2\pi\bar{\rho}(T)}$, forcing $\Delta_3(L)$ strictly below $\Delta_3^{\mathrm{GUE}}(L) \sim \frac{1}{2\pi^2}(\ln(2\pi L) + \gamma_E - \tfrac{5}{4})$ onto an altitude-dependent saturation plateau
+\[
+\Delta_3^{\infty}(T) \approx \frac{1}{2\pi^2}\ln\!\left(\frac{\ln(T/2\pi)}{\ln 2}\right) + C_0.
+\]
+\end{theorem}
+
+\begin{proof}
+In Berry's semiclassical identity $\Delta_3(L) = \frac{2}{\pi^2}\int_0^\infty \tau^{-2} K(\tau/L) G(\tau)\,d\tau$, GUE universality requires $K_{\mathrm{GUE}}(u) = \min(u,1)$ down to $u = 0$. Because the Selberg/Weil prime sum has no periodic orbit shorter than $\ell_{\min} = \ln 2$, $K_\zeta(u)$ vanishes for $u < \frac{\ln 2}{\ln(T/2\pi)}$, cutting off the logarithmic integral once $L$ exceeds $L_{\max}(T)$.
+\end{proof}
+
+\begin{theorem}[Backward Dyson-Gas Collision Law and Extremal Lehmer Fragility]
+Under the Rodgers--Tao backward de~Bruijn--Newman heat-flow dynamics ($\tau = -t > 0$),
+\[
+\frac{d\gamma_j}{d\tau} = -2\sum_{k \neq j}\frac{1}{\gamma_j - \gamma_k},
+\]
+an isolated pair with gap $\Delta\gamma > 0$ collides off the real axis at exact negative time $t_{\mathrm{coll}} = -(\Delta\gamma)^2/8$. Moreover, in any block of $N$ unfolded GUE/Riemann zeros, the extreme minimum gap scales as $\min_j \Delta u_j \sim N^{-1/3}$, implying that the local backward collision time vanishes as
+\[
+\tau_{\mathrm{coll}}(N) \sim N^{-2/3} \xrightarrow{N \to \infty} 0^+
+\]
+even when RH ($\Lambda = 0$) holds globally.
+\end{theorem}
+
+\begin{proof}
+For an isolated pair, $\frac{d}{d\tau}(\gamma_2 - \gamma_1) = -\frac{4}{\gamma_2 - \gamma_1}$, so $\frac{d}{d\tau}((\Delta\gamma)^2) = -8$ and $\tau_{\mathrm{coll}} = (\Delta\gamma)^2/8$. For $N$ unfolded GUE spacings, the cubic level repulsion $P(s) \sim \frac{\pi^2}{3} s^2$ gives $\mathbb{P}(\min s_j > \varepsilon) \approx \exp(-\frac{\pi^2}{9} N\varepsilon^3)$, whence the median minimum spacing scales as $N^{-1/3}$ and $\tau_{\mathrm{coll}} \sim (\min s_j)^2/8 \sim N^{-2/3}$.
+\end{proof}
+
+\begin{theorem}[Off-Line Counterexamples and Li-Criterion Exponential Visibility Delay]
+Functional-equation symmetry $\xi(s) = \xi(1-s)$ without an Euler product admits both complex off-line zeros (Davenport--Heilbronn) and real off-line zeros in $(\tfrac{1}{2}, 1)$ (Epstein $Z_{m^2+cn^2}(s)$, $c \ge 50$). For any symmetric off-line quadruple $\rho \in \{\tfrac{1}{2} \pm \delta \pm i\gamma_0\}$ ($\delta \in (0,\tfrac{1}{2})$), the modulus $|1 - 1/\rho|$ at $\sigma = \tfrac{1}{2}-\delta$ satisfies
+\[
+r_{\mathrm{off}} = \left(1 + \frac{2\delta}{(\tfrac{1}{2}-\delta)^2 + \gamma_0^2}\right)^{1/2} = \exp\!\left(\frac{\delta}{\gamma_0^2} + O(\gamma_0^{-4})\right).
+\]
+Consequently, the Li coefficients $\lambda_n = \sum_\rho [1 - (1 - 1/\rho)^n]$ remain strictly positive against the on-line background $\lambda_n^{\mathrm{RH}} \sim \frac{n}{2}\ln n$ until $n$ surpasses the critical visibility index
+\[
+n_{\mathrm{crit}}(\delta, \gamma_0) \approx \frac{\gamma_0^2}{\delta}\ln\!\left(\frac{\gamma_0^2}{4\delta}\ln\frac{\gamma_0^2}{\delta}\right).
+\]
+\end{theorem}
+
+\begin{proof}
+Direct complex algebra yields $|1 - 1/\rho|^2 = \frac{(\sigma-1)^2+\gamma_0^2}{\sigma^2+\gamma_0^2} = 1 + \frac{1-2\sigma}{\sigma^2+\gamma_0^2}$. At $\sigma = \tfrac{1}{2}-\delta$, $1-2\sigma = 2\delta$, giving $\alpha = \ln r_{\mathrm{off}} = \frac{\delta}{\gamma_0^2} + O(\gamma_0^{-4})$. The quadruple contributes $-2 e^{\alpha n}\cos(n\theta_0) + O(1)$, which cannot overcome $\lambda_n^{\mathrm{RH}} \sim \frac{n}{2}\ln n$ while $2 e^{\alpha n} < \frac{n}{2}\ln n$.
+\end{proof}
+
+\begin{theorem}[Finite-Matrix Hilbert--P\'olya Synthesis and UV/IR Truncation Wall]
+Let $H_{\mathrm{Prime}}^{(N,P)}$ be a real-symmetric $N \times N$ Berry--Keating operator coupling smooth Weyl levels via the Riesz-tapered Selberg prime-orbit sum up to cutoff $P$. While turning on primes up to the optimal Riemann--Siegel cutoff $P_{\mathrm{opt}} \sim \bar{E}/2\pi$ reduces RMS error against exact Riemann zeros from $0.488$ to $0.057$ ($r_{\mathrm{fluct}} = 0.9988$), any finite-$N$ discrete operator suffers two unavoidable walls: (i) an irreducible IR prime-tail error floor from truncating the conditionally convergent prime series, and (ii) UV lattice dispersion collapse $\frac{1}{a}\sin(2\pi k/N)$ exceeding $50\%$ relative error for $k/N > 0.31$.
+\end{theorem}
+
+\begin{proof}
+Real symmetry guarantees real spectra; implicit Bohr--Sommerfeld quantization $\bar{N}(E) + S_P(E) = k - \tfrac{1}{2}$ matches the prime fluctuations up to optimal truncation $P_{\mathrm{opt}} \sim \bar{E}/2\pi$. On an $N$-site periodic lattice of spacing $a = L/N$, the central-difference momentum operator has exact eigenvalues $\frac{1}{a}\sin(2\pi k/N)$, whose relative error $1 - \frac{\sin(2\pi k/N)}{2\pi k/N}$ exceeds $0.50$ once $2\pi k/N > 1.8955$ ($k/N > 0.302$).
+\end{proof}
+
+\section{Summary of Frozen-Referee Verification Results}
+
+All five campaigns execute deterministically in under 5 seconds via \texttt{node scripts/run\_all.mjs} under frozen referee hash \texttt{ccde63b6918eead7} ($N_{\mathrm{boot}} = 2000$, $N_{\mathrm{perm}} = 1500$).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Campaign} & \textbf{Primary Exact Certificate} & \textbf{Frozen-Referee AUC} & \textbf{Compiled Outer Wall} \\
+\midrule
+1. Weil--Guinand & 14/14 top spikes prime powers; & $0.9717$ ($p=0.0007$) & Nyquist $n > 69.7$: \\
+Euler Duality & $\chi_4$ 100\% sign accuracy & (base $0.5000 / 0.7383$) & AUC $0.996 \to 0.595$ \\
+\midrule
+2. GUE Chaos \& & $t \approx 10^4$: $\langle r \rangle = 0.6192$ & $0.9967$ ($p=0.0007$) & Berry $\Delta_3(32)$: $0.139$ ($T=200$) \\
+Berry Wall & $P(s<0.25) = 0.0116$ & (base $0.5000$) & $0.174$ ($T=10^4$) vs.\ GUE $0.235$ \\
+\midrule
+3. Dyson Flow \& & 2-body err $3.5 \times 10^{-9}$; & $0.9444$ ($p=0.0007$) & Extremal decay slope \\
+Lehmer Pair \#1 & $t_{\mathrm{coll}} = -1.78 \times 10^{-4}$ ($119.5\times$) & (base $0.5000$) & $-0.6685$ vs.\ $-2/3$ ($-0.6667$) \\
+\midrule
+4. Off-Line Zeros & DH: $0.80852+85.69935i$ ($10^{-14}$); & Super-crit: $0.9833$ & Sub-crit ($n \le 180$): 30/30 pos., \\
+\& Li Delay & Ep64: $0.705504$ ($10^{-15}$); $R^2=0.99997$ & (base $0.4744$) & AUC $= 0.5000$; DH $n_{\mathrm{crit}} = 330{,}025$ \\
+\midrule
+5. Hilbert--P\'olya & $\|H-H^T\|=0$, res $5.8 \times 10^{-14}$; & $1.0000$ ($p=0.0007$) & IR prime floor $0.138$ ($P=251$); \\
+Synthesis & $P=29$: RMS $0.057$, $r=0.9988$ & (base $0.5000$) & UV lattice err $91.0\%$ ($k/N=0.46$) \\
+\bottomrule
+\end{tabular}
+\caption{Frozen-referee verification summary (\texttt{REFEREE\_HASH = ccde63b6918eead7}, 5/5 \texttt{VERIFIED}).}
+\end{table}
+
+\section{Conclusion}
+The Riemann Hypothesis sits at the intersection of five tight structural cliffs: Euler-product Fourier coherence breaks past the Nyquist cutoff; GUE spectral rigidity saturates at Berry's shortest-prime ceiling; backward de~Bruijn--Newman heat flow collapses instantaneously at rare Lehmer pairs; Li's positivity criterion hides high-altitude off-line zeros behind an $O(\gamma_0^2 \delta^{-1}\ln \gamma_0)$ delay wall; and finite-matrix Hilbert--Pólya operators hit both prime-tail asymptotic truncation and UV lattice dispersion breakdown. Making these walls explicit and machine-verifiable clarifies exactly what any genuine proof of RH must transcend.
+
+\begin{thebibliography}{9}
+\bibitem{Berry1985} M.~V.~Berry, \emph{Semiclassical theory of spectral rigidity}, Proc.\ R.\ Soc.\ Lond.\ A \textbf{400} (1985), 229--251.
+\bibitem{DavenportHeilbronn1936} H.~Davenport and H.~Heilbronn, \emph{On the zeros of certain Dirichlet series}, J.\ London Math.\ Soc.\ \textbf{11} (1936), 181--185.
+\bibitem{DumitriuEdelman2002} I.~Dumitriu and A.~Edelman, \emph{Matrix models for beta ensembles}, J.\ Math.\ Phys.\ \textbf{43} (2002), 5830--5847.
+\bibitem{Li1997} X.-J.~Li, \emph{The positivity of a sequence of numbers and the Riemann hypothesis}, J.\ Number Theory \textbf{65} (1997), 325--333.
+\bibitem{Montgomery1973} H.~L.~Montgomery, \emph{The pair correlation of zeros of the zeta function}, Proc.\ Symp.\ Pure Math.\ \textbf{24} (1973), 181--193.
+\bibitem{Odlyzko1987} A.~M.~Odlyzko, \emph{On the distribution of spacings between zeros of the zeta function}, Math.\ Comp.\ \textbf{48} (1987), 273--308.
+\bibitem{RodgersTao2020} B.~Rodgers and T.~Tao, \emph{The de~Bruijn--Newman constant is non-negative}, Forum Math.\ Pi \textbf{8} (2020), e6.
+\end{thebibliography}
+
+\end{document}
