@@ -2,7 +2,7 @@
 /**
  * UNIFIED FROZEN VERIFICATION RUNNER — RIEMANN SPECTRAL OBSTRUCTION FOUNDRY.
  *
- * Executes all 5 independent analytic-number-theory & spectral-physics campaigns,
+ * Executes all 9 independent analytic-number-theory & spectral-physics campaigns,
  * verifies exact frozen referee hash consistency, writes receipts/latest_verification.json,
  * and exits non-zero if any theorem, residual, or outer-wall check fails.
  *
@@ -20,6 +20,10 @@ import { runCampaign2 } from "../src/campaign2_gue_chaos_and_berry_wall.mjs";
 import { runCampaign3 } from "../src/campaign3_debruijn_newman_dyson_flow.mjs";
 import { runCampaign4 } from "../src/campaign4_offline_zeros_and_li_obstruction.mjs";
 import { runCampaign5 } from "../src/campaign5_hilbert_polya_spectral_synthesis.mjs";
+import { runCampaign6 } from "../src/campaign6_debruijn_newman_chiral_defect.mjs";
+import { runCampaign7 } from "../src/campaign7_weil_bombieri_connes_positivity.mjs";
+import { runCampaign8 } from "../src/campaign8_connes_moscovici_prolate_weil.mjs";
+import { runCampaign9 } from "../src/campaign9_adelic_semilocal_trace_operator.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "..");
@@ -30,7 +34,11 @@ const runners = [
   { id: "campaign2", fn: runCampaign2 },
   { id: "campaign3", fn: runCampaign3 },
   { id: "campaign4", fn: runCampaign4 },
-  { id: "campaign5", fn: runCampaign5 }
+  { id: "campaign5", fn: runCampaign5 },
+  { id: "campaign6", fn: runCampaign6 },
+  { id: "campaign7", fn: runCampaign7 },
+  { id: "campaign8", fn: runCampaign8 },
+  { id: "campaign9", fn: runCampaign9 }
 ];
 
 console.log("========================================================================");

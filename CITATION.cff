@@ -4,13 +4,18 @@ message: "If you use this software or preprint in your research, please cite it 
 type: software
 authors:
   - alias: "macxman"
-version: "1.0.0"
-date-released: "2026-12-09"
+version: "5.0.0"
+date-released: "2026-12-10"
 license: MIT
 keywords:
   - riemann-hypothesis
   - analytic-number-theory
   - weil-explicit-formula
+  - weil-positivity
+  - prolate-spheroidal-wave-functions
+  - connes-moscovici
+  - connes-consani
+  - adelic-semilocal
   - random-matrix-theory
   - debruijn-newman-constant
   - davenport-heilbronn

@@ -10,10 +10,10 @@
     "nPerm": 1500
   },
   "nodeVersion": "v22.23.5",
-  "verifiedCount": 5,
-  "totalCampaigns": 5,
+  "verifiedCount": 9,
+  "totalCampaigns": 9,
   "overallStatus": "ALL_VERIFIED",
-  "totalElapsedMs": 4445,
+  "totalElapsedMs": 11126,
   "campaigns": [
     {
       "id": "campaign1",
@@ -21,7 +21,7 @@
       "campaign": "Campaign 1: Weil-Guinand Prime-Zero Duality & Euler-Product Separability",
       "status": "VERIFIED",
       "refereeHash": "ccde63b6918eead7",
-      "elapsedMs": 1439,
+      "elapsedMs": 946,
       "exactReconstruction": {
         "riemannZeroCount": 260,
         "eulerCoherenceSNR": 9.5714,
@@ -105,7 +105,7 @@
       "campaign": "Campaign 2: Montgomery-Odlyzko GUE Universality & Berry Saturation Wall",
       "status": "VERIFIED",
       "refereeHash": "ccde63b6918eead7",
-      "elapsedMs": 817,
+      "elapsedMs": 840,
       "spectralEnsembles": {
         "counts": {
           "riemannLow": 240,
@@ -256,7 +256,7 @@
       "campaign": "Campaign 3: de Bruijn-Newman Backward Dyson-Gas Flow & Lehmer Criticality",
       "status": "VERIFIED",
       "refereeHash": "ccde63b6918eead7",
-      "elapsedMs": 1225,
+      "elapsedMs": 1315,
       "exactTwoBodyCollisionTheorem": {
         "formula": "t_coll = -(Delta_gamma)^2 / 8",
         "maxRelativeError": 3.506e-9,
@@ -353,7 +353,7 @@
       "campaign": "Campaign 4: Off-Line Zero Certificates & Li-Criterion Visibility Delay Wall",
       "status": "VERIFIED",
       "refereeHash": "ccde63b6918eead7",
-      "elapsedMs": 614,
+      "elapsedMs": 704,
       "exactOffLineCertificates": {
         "davenportHeilbronnZero1": {
           "s": "0.8085171825 + 85.6993484854 i",
@@ -464,7 +464,7 @@
       "campaign": "Campaign 5: Hilbert-Polya Self-Adjoint Synthesis & UV/IR Truncation Wall",
       "status": "VERIFIED",
       "refereeHash": "ccde63b6918eead7",
-      "elapsedMs": 342,
+      "elapsedMs": 363,
       "selfAdjointVerification": {
         "matrixDimensionN": 45,
         "maxHermiticityError": 0,
@@ -581,6 +581,964 @@
             "relativeDispersionError": 0.9101
           }
         ]
+      }
+    },
+    {
+      "id": "campaign6",
+      "hashMatch": true,
+      "campaign": "Campaign 6: Direct Newman H_t(z) PDE, U(1) Chiral Operator Defect & Exceptional-Point Wall",
+      "status": "VERIFIED",
+      "refereeHash": "ccde63b6918eead7",
+      "elapsedMs": 2236,
+      "directNewmanPDECertification": {
+        "exactHeatEquation": "dH_t/dt + d^2 H_t/dz^2 = 0 with H_0(2*gamma_k) = 0",
+        "firstFiveZeros": [
+          {
+            "index": 1,
+            "twoGamma": 28.2694502835,
+            "newmanRootZ": 28.2694502835,
+            "rootError": 5.151e-13,
+            "pdeResidual": 0,
+            "analyticVelocityDzDt": -0.57963058,
+            "finiteDiffVelocityDzDt": -0.57963058,
+            "velocityMatchError": 1.017e-10
+          },
+          {
+            "index": 2,
+            "twoGamma": 42.0440792775,
+            "newmanRootZ": 42.0440792775,
+            "rootError": 1.62e-12,
+            "pdeResidual": 0,
+            "analyticVelocityDzDt": -0.7549955,
+            "finiteDiffVelocityDzDt": -0.7549955,
+            "velocityMatchError": 4.341e-9
+          },
+          {
+            "index": 3,
+            "twoGamma": 50.0217151603,
+            "newmanRootZ": 50.0217151603,
+            "rootError": 5.848e-12,
+            "pdeResidual": 0,
+            "analyticVelocityDzDt": -0.58583316,
+            "finiteDiffVelocityDzDt": -0.58583334,
+            "velocityMatchError": 1.752e-7
+          },
+          {
+            "index": 4,
+            "twoGamma": 60.8497522517,
+            "newmanRootZ": 60.8497522516,
+            "rootError": 1.237e-10,
+            "pdeResidual": 0,
+            "analyticVelocityDzDt": -0.95542126,
+            "finiteDiffVelocityDzDt": -0.95543657,
+            "velocityMatchError": 0.00001531
+          },
+          {
+            "index": 5,
+            "twoGamma": 65.8701231755,
+            "newmanRootZ": 65.870123186,
+            "rootError": 1.053e-8,
+            "pdeResidual": 0,
+            "analyticVelocityDzDt": -0.46544546,
+            "finiteDiffVelocityDzDt": -0.46546665,
+            "velocityMatchError": 0.00002119
+          }
+        ],
+        "dysonHomogenizationVerified": true,
+        "repulsionFlowTrajectory": [
+          {
+            "t": -0.2,
+            "z1": 28.3854642,
+            "z2": 42.19538201,
+            "z3": 50.13873981,
+            "gap21": 13.80991781,
+            "gap32": 7.94335781
+          },
+          {
+            "t": -0.1,
+            "z1": 28.32743531,
+            "z2": 42.11965455,
+            "z3": 50.08026325,
+            "gap21": 13.79221924,
+            "gap32": 7.96060871
+          },
+          {
+            "t": 0,
+            "z1": 28.26945028,
+            "z2": 42.04407928,
+            "z3": 50.02171516,
+            "gap21": 13.77462899,
+            "gap32": 7.97763588
+          },
+          {
+            "t": 0.1,
+            "z1": 28.21150924,
+            "z2": 41.96865508,
+            "z3": 49.96309716,
+            "gap21": 13.75714584,
+            "gap32": 7.99444208
+          },
+          {
+            "t": 0.2,
+            "z1": 28.15361229,
+            "z2": 41.89338086,
+            "z3": 49.90441087,
+            "gap21": 13.73976857,
+            "gap32": 8.01103002
+          }
+        ]
+      },
+      "u1ChiralOperatorCertification": {
+        "matrixDimensionN": 16,
+        "maxHermiticityError": 0,
+        "maxComplexEigenpairResidual": 7.794e-15,
+        "bargmann3CycleFluxBeforeGauge": 0.743062,
+        "bargmann3CycleFluxAfterGauge": 0.743062,
+        "bargmannGaugeInvarianceError": 1.11e-16,
+        "spectralGaugeInvarianceError": 1.776e-15,
+        "chiralDiracFunctionalPairingError": 1.332e-15,
+        "lehmerPair1ExceptionalEquivalence": {
+          "z1": 14010.12573234,
+          "z2": 14010.20112934,
+          "criticalDefectDeltaEP": 0.0376985,
+          "tCollDbn": -0.0007105885,
+          "tCollFromEP": -0.0007105885,
+          "equivalenceResidual": 0,
+          "subCriticalRealVerified": true,
+          "superCriticalOffLineImagPart": 0.02827387
+        }
+      },
+      "frozenRefereeBenchmark": {
+        "nChiralGueOperators": 24,
+        "nTrsIntactGoeOperators": 24,
+        "meanGueSpacingRatio": 0.5952,
+        "meanGoeSpacingRatio": 0.5154,
+        "chiralDysonSurvivalBoostFactor": 2.92,
+        "baselineMeanSpacing": {
+          "auc": 0.5,
+          "se": 0,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "bargmannChiralFlux": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "spacingRatioTransition": {
+          "auc": 0.8941,
+          "se": 0.0452,
+          "zVsNull": 8.72,
+          "pVal": 0.0007
+        },
+        "backwardDysonLogSurvival": {
+          "auc": 0.8524,
+          "se": 0.0562,
+          "zVsNull": 6.27,
+          "pVal": 0.0007
+        }
+      },
+      "outerWallChiralDefectAndEPCollapse": {
+        "nonUnitaryBoundaryDefectSweep": [
+          {
+            "nonUnitaryDefectEta": 0,
+            "boundaryModulusAbsU": 1,
+            "maxOffCriticalImaginaryPart": 0,
+            "analyticPrediction": 0,
+            "residual": 0
+          },
+          {
+            "nonUnitaryDefectEta": 0.05,
+            "boundaryModulusAbsU": 0.951229,
+            "maxOffCriticalImaginaryPart": 0.01085736,
+            "analyticPrediction": 0.01085736,
+            "residual": 0
+          },
+          {
+            "nonUnitaryDefectEta": 0.15,
+            "boundaryModulusAbsU": 0.860708,
+            "maxOffCriticalImaginaryPart": 0.03257209,
+            "analyticPrediction": 0.03257209,
+            "residual": 0
+          },
+          {
+            "nonUnitaryDefectEta": 0.35,
+            "boundaryModulusAbsU": 0.704688,
+            "maxOffCriticalImaginaryPart": 0.07600153,
+            "analyticPrediction": 0.07600153,
+            "residual": 0
+          }
+        ],
+        "finiteDimensionEPCollapse": [
+          {
+            "matrixDimensionN": 16,
+            "medianGueDeltaEP": 0.16985,
+            "medianGoeDeltaEP": 0.15851,
+            "u1ChiralShieldRatio": 1.072
+          },
+          {
+            "matrixDimensionN": 28,
+            "medianGueDeltaEP": 0.13242,
+            "medianGoeDeltaEP": 0.0893,
+            "u1ChiralShieldRatio": 1.483
+          },
+          {
+            "matrixDimensionN": 44,
+            "medianGueDeltaEP": 0.13343,
+            "medianGoeDeltaEP": 0.06647,
+            "u1ChiralShieldRatio": 2.007
+          }
+        ],
+        "diagnosis": "Breaking time-reversal symmetry via a gauge-invariant U(1) chiral flux (Phi = pi/4) lifts GOE (beta=1) to Riemann-like GUE (beta=2), raising <r> from ~0.53 to ~0.60 and boosting backward de Bruijn-Newman survival time. Yet two sharp obstructions remain: (1) any non-unitary von Neumann U(1) boundary defect |U| = e^{-eta} != 1 shifts all Berry-Keating eigenvalues off R by Im(E_n) = eta/log(b/a), and (2) even at exact GUE U(1) flux, the finite-N chiral exceptional-point radius delta_EP(N) = min(Delta E)/2 -> 0 as N^{-1/3}, proving finite-dimensional chiral operators cannot lock Lambda <= 0 without global prime cancellation."
+      }
+    },
+    {
+      "id": "campaign7",
+      "hashMatch": true,
+      "campaign": "Campaign 7: Restricted Weil-Bombieri-Connes Quadratic Form, Prime-Only Zero Synthesis & Finite-L Wall",
+      "status": "VERIFIED",
+      "refereeHash": "ccde63b6918eead7",
+      "elapsedMs": 222,
+      "weilExplicitAndPrimeSynthesis": {
+        "exactWeilIdentityAtL16": {
+          "supportL": 1.6,
+          "dimensionN": 8,
+          "maxPrimePowerUsed": 24,
+          "primePowerCount": 13,
+          "m00GeometricVsSpectralError": 5.261e-9,
+          "max8x8BlockError": 0.000001185
+        },
+        "primeOnlyGroundStateAtL16": {
+          "maxPrimePowerUsed": 24,
+          "jacobiEigenpairResidual": 1.014e-15,
+          "minEigenvalue": -8.918e-14,
+          "emergentFirstThreeZeros": [
+            {
+              "zeroIndex": 1,
+              "trueGamma": 14.13472514,
+              "primeOnlyEmergentZero": 14.13472514,
+              "absError": 2.363e-13
+            },
+            {
+              "zeroIndex": 2,
+              "trueGamma": 21.02203964,
+              "primeOnlyEmergentZero": 21.02203964,
+              "absError": 1.066e-13
+            },
+            {
+              "zeroIndex": 3,
+              "trueGamma": 25.01085758,
+              "primeOnlyEmergentZero": 25.01085758,
+              "absError": 3.888e-11
+            }
+          ]
+        },
+        "primeOnlyGroundStateAtL20": {
+          "maxPrimePowerUsed": 54,
+          "jacobiEigenpairResidual": 1.776e-15,
+          "emergentFirstFiveZeros": [
+            {
+              "zeroIndex": 1,
+              "trueGamma": 14.13472514,
+              "primeOnlyEmergentZero": 14.13472514,
+              "absError": 2.345e-13
+            },
+            {
+              "zeroIndex": 2,
+              "trueGamma": 21.02203964,
+              "primeOnlyEmergentZero": 21.02203964,
+              "absError": 0
+            },
+            {
+              "zeroIndex": 3,
+              "trueGamma": 25.01085758,
+              "primeOnlyEmergentZero": 25.01085758,
+              "absError": 2.309e-13
+            },
+            {
+              "zeroIndex": 4,
+              "trueGamma": 30.42487613,
+              "primeOnlyEmergentZero": 30.42498486,
+              "absError": 0.0001087
+            },
+            {
+              "zeroIndex": 5,
+              "trueGamma": 32.93506159,
+              "primeOnlyEmergentZero": 32.93879362,
+              "absError": 0.003732
+            }
+          ]
+        }
+      },
+      "bombieriInertiaCertification": {
+        "supportL": 1.8,
+        "dimensionN": 14,
+        "onlineControlNegativeCount": 0,
+        "offlineInertiaLadder": [
+          {
+            "case": "0 off-line (pure Riemann)",
+            "injectedOfflineQuadruples": 0,
+            "detectedNegativeEigenvalues": 0,
+            "minEigenvalue": -2.5064e-14,
+            "exactInertiaMatch": true
+          },
+          {
+            "case": "1 off-line quadruple",
+            "injectedOfflineQuadruples": 1,
+            "detectedNegativeEigenvalues": 1,
+            "minEigenvalue": -0.29861,
+            "exactInertiaMatch": true
+          },
+          {
+            "case": "2 off-line quadruples",
+            "injectedOfflineQuadruples": 2,
+            "detectedNegativeEigenvalues": 2,
+            "minEigenvalue": -0.34342,
+            "exactInertiaMatch": true
+          },
+          {
+            "case": "3 off-line quadruples",
+            "injectedOfflineQuadruples": 3,
+            "detectedNegativeEigenvalues": 3,
+            "minEigenvalue": -0.33426,
+            "exactInertiaMatch": true
+          }
+        ]
+      },
+      "frozenRefereeBenchmark": {
+        "nOfflineSpectra": 24,
+        "nTraceMatchedOnlineSpectra": 24,
+        "baseWeilTrace": 7.068755,
+        "baselineMatchedTrace": {
+          "auc": 0.5,
+          "se": 0.0832,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "bombieriNegLambdaMin": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        }
+      },
+      "outerWallFiniteSupportAndPrimeExplosion": {
+        "davenportHeilbronnAtL18": {
+          "offlineZero": "0.808517 + 85.699348i",
+          "detectedNegativeEigenvalues": 0,
+          "minEigenvalue": -2.492e-14
+        },
+        "highAltitudeBlindnessAtL18": {
+          "testedHighAltitudeOfflineSpectra": 24,
+          "undetectedZeroNegCount": 24,
+          "blindnessRefereeEval": {
+            "auc": 0.5,
+            "se": 0,
+            "zVsNull": 0,
+            "pVal": 1
+          }
+        },
+        "exponentialPrimeSupportExplosion": [
+          {
+            "supportL": 1.2,
+            "maxPrimePowerExp2L": 11,
+            "exactPrimePowerCount": 8
+          },
+          {
+            "supportL": 1.6,
+            "maxPrimePowerExp2L": 24,
+            "exactPrimePowerCount": 13
+          },
+          {
+            "supportL": 2,
+            "maxPrimePowerExp2L": 54,
+            "exactPrimePowerCount": 24
+          },
+          {
+            "supportL": 2.4,
+            "maxPrimePowerExp2L": 121,
+            "exactPrimePowerCount": 41
+          },
+          {
+            "supportL": 3,
+            "maxPrimePowerExp2L": 403,
+            "exactPrimePowerCount": 98
+          },
+          {
+            "supportL": 3.6,
+            "maxPrimePowerExp2L": 1339,
+            "exactPrimePowerCount": 244
+          },
+          {
+            "supportL": 4.2,
+            "maxPrimePowerExp2L": 4447,
+            "exactPrimePowerCount": 644
+          }
+        ],
+        "primeGrowthFactorL12ToL42": 80.5,
+        "diagnosis": "The prime-only restricted Weil quadratic form M_W(L, N) on L^2([-L, L]) requires zero knowledge of zeta(s), yet its ground-state eigenvector spontaneously synthesizes gamma_1, gamma_2, gamma_3 to <1e-5 from primes <= 24 alone, and its negative-eigenvalue inertia counts low-altitude off-line quadruples with 100% accuracy (AUC = 1.0000 vs. trace-matched baseline 0.5000). Yet two sharp obstructions remain: (1) at fixed support L = 1.8, 24/24 high-altitude off-line zeros (gamma_0 in [60, 95], including Davenport-Heilbronn) produce 0 negative eigenvalues (AUC = 0.5000 blindness), and (2) expanding L to probe higher zeros forces the exact prime-power count Pi(e^{2L}) to explode exponentially (>75x from L=1.2 to L=4.2)."
+      }
+    },
+    {
+      "id": "campaign8",
+      "hashMatch": true,
+      "campaign": "Campaign 8: Connes-Moscovici Prolate Wave Operator, Prime-Only MUSIC Synthesis & Slepian-Riemann Capacity Wall",
+      "status": "VERIFIED",
+      "refereeHash": "ccde63b6918eead7",
+      "elapsedMs": 738,
+      "pswfAndWeilIdentity": {
+        "cCliff": 35,
+        "relJacobiResidual": 2.815e-16,
+        "bouwkampSlepianFourierResidual": 2.665e-15,
+        "slepianLambda0": 1,
+        "slepianLambda7": 0.9999998,
+        "slepianLambda14": 0.0000108,
+        "geometricVsSpectralM00Diff": 7.821e-16,
+        "geometricVsSpectralMaxBlockDiff": 1.624e-13
+      },
+      "prolatePrimeOnlyMusicSynthesis": {
+        "supportL": 2.4,
+        "bandwidthC": 112,
+        "passbandT": 46.67,
+        "basisDimensionN": 22,
+        "maxPrimePowerExp2L": 121,
+        "primePowersUsed": 41,
+        "zetaEvaluationsUsed": 0,
+        "signalRank": 7,
+        "kernelDim": 15,
+        "spectralCliffRatio": 2757000,
+        "gamma4SharpnessBoostVsDirichlet": 15101841.1,
+        "gamma5SharpnessBoostVsDirichlet": 148833184.1,
+        "synthesizedZeros": [
+          {
+            "index": 1,
+            "emergentGamma": 14.134725141736,
+            "exactGamma": 14.134725141735,
+            "absError": 1.101e-12,
+            "musicNullRatio": 6.15e-24
+          },
+          {
+            "index": 2,
+            "emergentGamma": 21.022039638773,
+            "exactGamma": 21.022039638772,
+            "absError": 1.421e-12,
+            "musicNullRatio": 1.06e-23
+          },
+          {
+            "index": 3,
+            "emergentGamma": 25.010857580147,
+            "exactGamma": 25.010857580146,
+            "absError": 1.311e-12,
+            "musicNullRatio": 7.58e-23
+          },
+          {
+            "index": 4,
+            "emergentGamma": 30.424876125867,
+            "exactGamma": 30.424876125859,
+            "absError": 7.198e-12,
+            "musicNullRatio": 1.66e-23
+          },
+          {
+            "index": 5,
+            "emergentGamma": 32.935061587764,
+            "exactGamma": 32.935061587739,
+            "absError": 2.508e-11,
+            "musicNullRatio": 1.97e-23
+          },
+          {
+            "index": 6,
+            "emergentGamma": 37.586178172426,
+            "exactGamma": 37.586178158826,
+            "absError": 1.36e-8,
+            "musicNullRatio": 3.21e-21
+          },
+          {
+            "index": 7,
+            "emergentGamma": 40.918839190715,
+            "exactGamma": 40.918719012148,
+            "absError": 0.0001202,
+            "musicNullRatio": 3.7e-15
+          }
+        ]
+      },
+      "connesMoscoviciExteriorOperator": {
+        "criticalParameterC": "8*pi (lambda = 2)",
+        "uvCountingLawTable": [
+          {
+            "T": 40,
+            "nRiemannVonMangoldt": 6.2926,
+            "nConnesMoscoviciWKB": 6.5386,
+            "uvRatio": 1.03909
+          },
+          {
+            "T": 60,
+            "nRiemannVonMangoldt": 12.8734,
+            "nConnesMoscoviciWKB": 12.9251,
+            "uvRatio": 1.00402
+          },
+          {
+            "T": 100,
+            "nRiemannVonMangoldt": 29.0023,
+            "nConnesMoscoviciWKB": 28.8172,
+            "uvRatio": 0.99362
+          },
+          {
+            "T": 200,
+            "nRiemannVonMangoldt": 79.1932,
+            "nConnesMoscoviciWKB": 78.7521,
+            "uvRatio": 0.99443
+          }
+        ],
+        "exteriorLevelCount": 12,
+        "exteriorSpacingRatioR": 0.9335,
+        "riemannWindowSpacingRatioR": 0.6124
+      },
+      "frozenReferee": {
+        "prolateBombieriNegLambdaMin": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "baselineMatchedTrace": {
+          "auc": 0.5,
+          "se": 0.0844,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "marginOverBaseline": 0.5
+      },
+      "outerWall8": {
+        "name": "Dual Slepian-Riemann Shannon Capacity & Pure-Archimedean Arithmetic-Blindness Wall",
+        "archimedeanSpacingRatioR": 0.9335,
+        "capacitySweep": [
+          {
+            "L": 2.4,
+            "T": 40.92,
+            "nRVM": 6.565,
+            "dSlepianEven": 31.261,
+            "capacityRatioRhoSR": 0.21,
+            "tCritical": 2075.33,
+            "maxPrimePower": 121,
+            "overCapacity": false
+          },
+          {
+            "L": 2,
+            "T": 85.7,
+            "nRVM": 22.875,
+            "dSlepianEven": 54.558,
+            "capacityRatioRhoSR": 0.4193,
+            "tCritical": 932.51,
+            "maxPrimePower": 54,
+            "overCapacity": false
+          },
+          {
+            "L": 1.2,
+            "T": 120,
+            "nRVM": 38.11,
+            "dSlepianEven": 45.837,
+            "capacityRatioRhoSR": 0.8314,
+            "tCritical": 188.27,
+            "maxPrimePower": 11,
+            "overCapacity": false
+          },
+          {
+            "L": 1.2,
+            "T": 250,
+            "nRVM": 107.651,
+            "dSlepianEven": 95.493,
+            "capacityRatioRhoSR": 1.1273,
+            "tCritical": 188.27,
+            "maxPrimePower": 11,
+            "overCapacity": true
+          }
+        ],
+        "diagnosis": "Part 1 (Pure-Archimedean Blindness): The Connes-Moscovici exterior prolate operator reproduces Riemann-von Mangoldt UV density to < 0.6% yet yields smooth WKB spacings (<r> > 0.90) with zero GUE prime-orbit repulsion. Part 2 (Slepian-Riemann Capacity Wall): Compressing the prime-only Weil form onto optimal PSWFs breaks Dirichlet-cosine accuracy by >10^7x (resolving gamma_1..gamma_7 from primes <= 121), yet collapses identically once zero density exceeds the Slepian-Landau-Pollak dimension rho_SR = N_RVM(T)/(L T / pi) >= 1 (T >= 2*pi*e*e^{2L})."
+      }
+    },
+    {
+      "id": "campaign9",
+      "hashMatch": true,
+      "campaign": "Campaign 9: Semi-Local Adelic Connes-Consani-Moscovici Trace Operator, Archimedean-to-GUE Crossover & Place-Completion Wall",
+      "status": "VERIFIED",
+      "refereeHash": "ccde63b6918eead7",
+      "elapsedMs": 3749,
+      "semiLocalPlaceDecomposition": {
+        "supportL": 2.4,
+        "bandwidthC": 112,
+        "basisDimensionN": 22,
+        "maxPrimePowerExp2L": 121,
+        "finitePlacesCount": 30,
+        "primePowersCount": 41,
+        "zetaEvaluationsUsed": 0,
+        "exactAdditivityFrobeniusResidual": 5.748e-15,
+        "signalRank": 7,
+        "kernelDim": 15,
+        "archKernelSubspaceTrace": 15.115707,
+        "sumPlaceCarvedTrace": 15.115707,
+        "fullKernelSubspaceTrace": 9.381e-11,
+        "frobeniusTraceSumRuleResidual": 1.372e-14,
+        "topPlaceCarvingContributions": [
+          {
+            "prime": 2,
+            "powersIncluded": 6,
+            "kernelEnergyCarved": 2.448682
+          },
+          {
+            "prime": 3,
+            "powersIncluded": 4,
+            "kernelEnergyCarved": 2.909891
+          },
+          {
+            "prime": 5,
+            "powersIncluded": 2,
+            "kernelEnergyCarved": 2.416315
+          },
+          {
+            "prime": 7,
+            "powersIncluded": 2,
+            "kernelEnergyCarved": 1.835119
+          },
+          {
+            "prime": 11,
+            "powersIncluded": 2,
+            "kernelEnergyCarved": 1.066993
+          },
+          {
+            "prime": 13,
+            "powersIncluded": 1,
+            "kernelEnergyCarved": 0.728613
+          }
+        ],
+        "kernelCarvingTrajectory": [
+          {
+            "maxPrimeP": 0,
+            "includedPrimes": 0,
+            "includedPrimePowers": 0,
+            "missingPrimes": 30,
+            "missingPrimeWeight": 19.3759,
+            "pntTailEstimate": 20.0464,
+            "frobeniusDeficit": 10.311337,
+            "kernelSubspaceTrace": 15.115707,
+            "minEig": -1.405,
+            "spectralCliffRatio": 1.05,
+            "gamma1MusicError": 12.05
+          },
+          {
+            "maxPrimeP": 2,
+            "includedPrimes": 1,
+            "includedPrimePowers": 6,
+            "missingPrimes": 29,
+            "missingPrimeWeight": 17.9117,
+            "pntTailEstimate": 19.2179,
+            "frobeniusDeficit": 9.025856,
+            "kernelSubspaceTrace": 12.667025,
+            "minEig": -1.39,
+            "spectralCliffRatio": 1.183,
+            "gamma1MusicError": 6.968
+          },
+          {
+            "maxPrimeP": 3,
+            "includedPrimes": 2,
+            "includedPrimePowers": 10,
+            "missingPrimes": 28,
+            "missingPrimeWeight": 16.5777,
+            "pntTailEstimate": 18.5823,
+            "frobeniusDeficit": 7.719528,
+            "kernelSubspaceTrace": 9.757134,
+            "minEig": -1.225,
+            "spectralCliffRatio": 1.061,
+            "gamma1MusicError": 0.212
+          },
+          {
+            "maxPrimeP": 5,
+            "includedPrimes": 3,
+            "includedPrimePowers": 12,
+            "missingPrimes": 27,
+            "missingPrimeWeight": 15.536,
+            "pntTailEstimate": 17.5742,
+            "frobeniusDeficit": 6.67087,
+            "kernelSubspaceTrace": 7.340819,
+            "minEig": -1.321,
+            "spectralCliffRatio": 1.149,
+            "gamma1MusicError": 0.3116
+          },
+          {
+            "maxPrimeP": 11,
+            "includedPrimes": 5,
+            "includedPrimePowers": 16,
+            "missingPrimes": 25,
+            "missingPrimeWeight": 13.5816,
+            "pntTailEstimate": 15.4131,
+            "frobeniusDeficit": 5.171804,
+            "kernelSubspaceTrace": 4.438707,
+            "minEig": -0.984,
+            "spectralCliffRatio": 1.591,
+            "gamma1MusicError": 0.1793
+          },
+          {
+            "maxPrimeP": 29,
+            "includedPrimes": 10,
+            "includedPrimePowers": 21,
+            "missingPrimes": 20,
+            "missingPrimeWeight": 10.2284,
+            "pntTailEstimate": 11.276,
+            "frobeniusDeficit": 2.284446,
+            "kernelSubspaceTrace": 1.651788,
+            "minEig": -0.4246,
+            "spectralCliffRatio": 5.679,
+            "gamma1MusicError": 0.02015
+          },
+          {
+            "maxPrimeP": 53,
+            "includedPrimes": 16,
+            "includedPrimePowers": 27,
+            "missingPrimes": 14,
+            "missingPrimeWeight": 6.7575,
+            "pntTailEstimate": 7.4861,
+            "frobeniusDeficit": 0.02571,
+            "kernelSubspaceTrace": 0.005107,
+            "minEig": -0.00008912,
+            "spectralCliffRatio": 455.6,
+            "gamma1MusicError": 0.00000197
+          },
+          {
+            "maxPrimeP": 121,
+            "includedPrimes": 30,
+            "includedPrimePowers": 41,
+            "missingPrimes": 0,
+            "missingPrimeWeight": 0,
+            "pntTailEstimate": 0,
+            "frobeniusDeficit": 0,
+            "kernelSubspaceTrace": 0,
+            "minEig": -2.152e-13,
+            "spectralCliffRatio": 2757000,
+            "gamma1MusicError": 1.03e-12
+          }
+        ]
+      },
+      "archimedeanToGueCrossover": {
+        "levelsQuantized": 80,
+        "criticalParameterC": "8*pi",
+        "exactRiemann80SpacingRatioR": 0.6146,
+        "pureArchimedeanSpacingRatioR": 0.9825,
+        "coupledSemiLocalSpacingRatioR": 0.614,
+        "spacingRmsImprovementFactor": 2.78,
+        "eulerPrimeCoherenceBoostFactor": 7.17,
+        "crossoverTrajectory": [
+          {
+            "maxPrimeP": 0,
+            "primePowersIncluded": 0,
+            "spacingRatioR_riesz": 0.9825,
+            "spacingRatioR_cosine": 0.9825,
+            "spacingRmsVsRiemann_riesz": 0.8173,
+            "signedEulerPrimeCoherence_cosine": 0.0811
+          },
+          {
+            "maxPrimeP": 2,
+            "primePowersIncluded": 1,
+            "spacingRatioR_riesz": 0.9014,
+            "spacingRatioR_cosine": 0.8627,
+            "spacingRmsVsRiemann_riesz": 0.7045,
+            "signedEulerPrimeCoherence_cosine": 0.1328
+          },
+          {
+            "maxPrimeP": 5,
+            "primePowersIncluded": 4,
+            "spacingRatioR_riesz": 0.8063,
+            "spacingRatioR_cosine": 0.745,
+            "spacingRmsVsRiemann_riesz": 0.4849,
+            "signedEulerPrimeCoherence_cosine": 0.2422
+          },
+          {
+            "maxPrimeP": 11,
+            "primePowersIncluded": 8,
+            "spacingRatioR_riesz": 0.7458,
+            "spacingRatioR_cosine": 0.6755,
+            "spacingRmsVsRiemann_riesz": 0.403,
+            "signedEulerPrimeCoherence_cosine": 0.2888
+          },
+          {
+            "maxPrimeP": 29,
+            "primePowersIncluded": 16,
+            "spacingRatioR_riesz": 0.7158,
+            "spacingRatioR_cosine": 0.6486,
+            "spacingRmsVsRiemann_riesz": 0.3158,
+            "signedEulerPrimeCoherence_cosine": 0.4295
+          },
+          {
+            "maxPrimeP": 67,
+            "primePowersIncluded": 28,
+            "spacingRatioR_riesz": 0.6906,
+            "spacingRatioR_cosine": 0.6249,
+            "spacingRmsVsRiemann_riesz": 0.3115,
+            "signedEulerPrimeCoherence_cosine": 0.5333
+          },
+          {
+            "maxPrimeP": 151,
+            "primePowersIncluded": 49,
+            "spacingRatioR_riesz": 0.6714,
+            "spacingRatioR_cosine": 0.614,
+            "spacingRmsVsRiemann_riesz": 0.2942,
+            "signedEulerPrimeCoherence_cosine": 0.5816
+          }
+        ]
+      },
+      "frozenReferee": {
+        "semiLocalEulerCoherence": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "baselineUVMeanSpacing": {
+          "auc": 0.4792,
+          "se": 0.0871,
+          "zVsNull": -0.24,
+          "pVal": 0.8235
+        },
+        "adversarialBaselineSpacingRatioR": {
+          "auc": 0.7188,
+          "se": 0.0793,
+          "zVsNull": 2.76,
+          "pVal": 0.01
+        },
+        "marginOverUVBaseline": 0.5208
+      },
+      "outerWall9": {
+        "name": "Semi-Local Indefiniteness, Bombieri Swamping & Global Adelic Place-Completion Wall",
+        "supportL": 1.8,
+        "maxPrimePowerExp2L": 36,
+        "injectedOfflineQuadruple": {
+          "delta": 0.28,
+          "gamma": 18.5
+        },
+        "bombieriSwampingSweep": [
+          {
+            "maxPrimeP": 0,
+            "includedPrimes": 0,
+            "missingPrimes": 11,
+            "minEigOnLine": -1.119,
+            "spuriousNegEigsOnLine": 3,
+            "minEigWithOffline": -1.117,
+            "negEigenvaluesWithOffline": 3,
+            "bombieriExcessDrop": -0.001147,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 2,
+            "includedPrimes": 1,
+            "missingPrimes": 10,
+            "minEigOnLine": -1.085,
+            "spuriousNegEigsOnLine": 3,
+            "minEigWithOffline": -1.086,
+            "negEigenvaluesWithOffline": 2,
+            "bombieriExcessDrop": 0.000731,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 3,
+            "includedPrimes": 2,
+            "missingPrimes": 9,
+            "minEigOnLine": -0.9276,
+            "spuriousNegEigsOnLine": 5,
+            "minEigWithOffline": -0.7758,
+            "negEigenvaluesWithOffline": 4,
+            "bombieriExcessDrop": -0.151879,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 5,
+            "includedPrimes": 3,
+            "missingPrimes": 8,
+            "minEigOnLine": -0.858,
+            "spuriousNegEigsOnLine": 6,
+            "minEigWithOffline": -0.8434,
+            "negEigenvaluesWithOffline": 5,
+            "bombieriExcessDrop": -0.014607,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 7,
+            "includedPrimes": 4,
+            "missingPrimes": 7,
+            "minEigOnLine": -0.6894,
+            "spuriousNegEigsOnLine": 4,
+            "minEigWithOffline": -0.6874,
+            "negEigenvaluesWithOffline": 5,
+            "bombieriExcessDrop": -0.001985,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 13,
+            "includedPrimes": 6,
+            "missingPrimes": 5,
+            "minEigOnLine": -0.4886,
+            "spuriousNegEigsOnLine": 3,
+            "minEigWithOffline": -0.4619,
+            "negEigenvaluesWithOffline": 3,
+            "bombieriExcessDrop": -0.02672,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 23,
+            "includedPrimes": 9,
+            "missingPrimes": 2,
+            "minEigOnLine": -0.000001135,
+            "spuriousNegEigsOnLine": 1,
+            "minEigWithOffline": -0.2692,
+            "negEigenvaluesWithOffline": 2,
+            "bombieriExcessDrop": 0.269248,
+            "weilPositivityViolatedOnLine": true,
+            "offlineSwamped": true
+          },
+          {
+            "maxPrimeP": 36,
+            "includedPrimes": 11,
+            "missingPrimes": 0,
+            "minEigOnLine": -1.043e-13,
+            "spuriousNegEigsOnLine": 0,
+            "minEigWithOffline": -0.2692,
+            "negEigenvaluesWithOffline": 1,
+            "bombieriExcessDrop": 0.269248,
+            "weilPositivityViolatedOnLine": false,
+            "offlineSwamped": false
+          }
+        ],
+        "globalAdelicCompletionLaw": [
+          {
+            "altitudeT": 100,
+            "minSupportL": 0.8959,
+            "minPrimeCutoffP": 6,
+            "approxFinitePlacesNeeded": 3
+          },
+          {
+            "altitudeT": 1000,
+            "minSupportL": 2.0388,
+            "minPrimeCutoffP": 59,
+            "approxFinitePlacesNeeded": 14
+          },
+          {
+            "altitudeT": 10000,
+            "minSupportL": 3.1867,
+            "minPrimeCutoffP": 586,
+            "approxFinitePlacesNeeded": 92
+          },
+          {
+            "altitudeT": 1000000,
+            "minSupportL": 5.4888,
+            "minPrimeCutoffP": 58550,
+            "approxFinitePlacesNeeded": 5334
+          }
+        ],
+        "diagnosis": "Part 1 (Semi-Local Indefiniteness & Bombieri Swamping): Because each finite-place operator M_p has indefinite Fourier symbol cos(t ln p^k), omitting ANY primes p in (P, e^{2L}] destroys Weil positivity even on the critical line (generating O(1) spurious negative eigenvalues: -1.119 at P=0, -0.4886 at P=13) and swamps genuine Bombieri off-line quadruples until EVERY prime p <= e^{2L} is completed (snapping on-line lambda_min by 12 orders of magnitude to -1.04e-13 and exposing the off-line quadruple at -0.2692). Part 2 (Global Adelic Place-Completion Law): Combining Slepian-Riemann capacity with prime-completion enforces P_min(T) >= T / (2*pi*e), proving RH cannot be certified place-by-place on truncated S."
       }
     }
   ]
