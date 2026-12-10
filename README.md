@@ -2,20 +2,20 @@
 
 **The Riemann Hypothesis Spectral Obstruction Foundry** — a zero-dependency, deterministic analytic number theory and spectral physics verification suite built in pure Node.js (`>= 18`).
 
-> **Epistemic Boundary:** This repository does **not** claim a proof or refutation of the Riemann Hypothesis (RH). It certifies nine exact mathematical laws and nine quantitative **outer walls** demonstrating precisely where functional-equation symmetry, GUE random-matrix universality, backward de Bruijn–Newman Dyson flow, finite-$n$ Li positivity, finite-matrix Hilbert–Pólya operators, $U(1)$ chiral-flux operators, finite-support Weil quadratic forms, Connes–Moscovici prolate wave compression, and semi-local adelic finite-place truncations break down.
+> **Epistemic Boundary:** This repository does **not** claim a proof or refutation of the Riemann Hypothesis (RH). It certifies ten exact mathematical laws and ten quantitative **outer walls** demonstrating precisely where functional-equation symmetry, GUE random-matrix universality, backward de Bruijn–Newman Dyson flow, finite-$n$ Li positivity, finite-matrix Hilbert–Pólya operators, $U(1)$ chiral-flux operators, finite-support Weil quadratic forms, Connes–Moscovici prolate wave compression, semi-local adelic finite-place truncations, and the finite-rank $\mathbb{F}_q$ function-field étale closure diverge from the infinite-dimensional $\operatorname{Spec}\mathbb{Z}$ wall over $\mathbb{Q}$.
 
 ---
 
-## Quick Verification (Zero Dependencies, ~12 Seconds)
+## Quick Verification (Zero Dependencies, ~13 Seconds)
 
 ```bash
 npm test
 # or separately:
-node --test src/core/chiralDbnEngine.test.mjs src/core/weilQuadraticFormEngine.test.mjs src/core/prolateWeilEngine.test.mjs src/core/adelicSemiLocalEngine.test.mjs
+node --test src/core/chiralDbnEngine.test.mjs src/core/weilQuadraticFormEngine.test.mjs src/core/prolateWeilEngine.test.mjs src/core/adelicSemiLocalEngine.test.mjs src/core/functionFieldWeilEngine.test.mjs
 node scripts/run_all.mjs
 ```
 
-Expected output: `12/12` unit tests `PASS` and `9/9 VERIFIED` under frozen statistical/numerical referee hash `ccde63b6918eead7`, writing a machine-verifiable receipt to `receipts/latest_verification.json`.
+Expected output: `15/15` unit tests `PASS` and `10/10 VERIFIED` under frozen statistical/numerical referee hash `ccde63b6918eead7`, writing a machine-verifiable receipt to `receipts/latest_verification.json`.
 
 ---
 
@@ -32,6 +32,7 @@ Expected output: `12/12` unit tests `PASS` and `9/9 VERIFIED` under frozen stati
 | **7. Weil–Bombieri–Connes Quadratic Form** (`src/campaign7_weil_bombieri_connes_positivity.mjs`) | Exact prime-only $M_W(L, N)$ (`M[0][0]` err `5.26e-9`, ZERO $\zeta$ evaluations): ground-state eigenvector synthesizes $\gamma_1, \gamma_2, \gamma_3$ to **`2.3e-13` / `0` / `2.3e-13`** from primes $\le 54$ alone (`L=2.0`, plus $\gamma_4, \gamma_5$); exact Bombieri inertia `0 → 1 → 2 → 3` negative eigenvalues on off-line quadruples. | Off-line vs. trace-matched on-line Weil matrices at $L=1.8$: $-\lambda_{\min}(M_W)$ **`AUC = 1.0000`** (`p = 0.0007`; trace baseline `0.5000`). | **Finite-$L$ Blindness & $e^{2L}$ Prime-Explosion Wall**: at $L=1.8$, **24/24** high-altitude off-line zeros ($\gamma_0 \in [60, 95]$, incl. Davenport–Heilbronn) show **`0`** negative eigenvalues (**`AUC = 0.5000`**); prime-power count explodes **`80.5×`** from $L=1.2$ to $L=4.2$. |
 | **8. Connes–Moscovici Prolate Weil & MUSIC** (`src/campaign8_connes_moscovici_prolate_weil.mjs`) | Exact PSWFs (`Jacobi res = 2.82e-16`, Bouwkamp–Slepian Fourier `2.67e-15`, Prolate-Weil `M00 diff = 7.82e-16`): prime-only MUSIC ($L=2.4, c=112, N=22$, **41** prime powers $\le 121$, ZERO $\zeta$ evals, cliff `2.76e6×`) synthesizes **$\gamma_1 \dots \gamma_7$** (`gamma_4` err `7.20e-12`, **`1.51e7×`** sharper; `gamma_5` err `2.51e-11`, **`1.49e8×`** sharper than Dirichlet cosines!); exterior WKB matches Riemann–von Mangoldt to `< 0.56%` at $T=200$. | Prolate-Weil off-line vs. trace-matched on-line Bombieri detection: $-\lambda_{\min}(M_W^{\text{PSWF}})$ **`AUC = 1.0000`** (`p = 0.0007`; trace baseline `0.5000`). | **Dual Slepian–Riemann Capacity & Pure-Archimedean Wall**: exterior prolate WKB yields smooth clockwork spacings (**`<r> = 0.9335`** vs. Riemann `0.6124`, zero prime-orbit repulsion); Prolate-Weil collapses identically once $\rho_{\text{SR}} = N_{\text{RVM}}(T)/(LT/\pi) \ge 1$ ($T \ge 2\pi e \cdot e^{2L}$: at $L=1.2$, $\rho_{\text{SR}} = 0.831 \to 1.127$ across $T_{\text{crit}} = 188.27$). |
 | **9. Semi-Local Adelic Trace Operator** (`src/campaign9_adelic_semilocal_trace_operator.mjs`) | Exact place-by-place decomposition $M_W^{(S)} = M_W^{(\{\infty\})} - \sum_{p \in S_f} M_p$ (`Frobenius res = 5.75e-15`, Frobenius kernel-carving trace sum rule `1.37e-14`, cliff `1.05× → 2.76e6×`, $\gamma_1$ err `12.05 → 1.03e-12`); coupling Connes–Moscovici ($c=8\pi$) to $p$-adic prime orbits breaks clockwork **`<r> = 0.9825`** into exact GUE **`0.6140`** (vs. Riemann `0.6146`), cuts spacing RMS **`2.78×`**, and boosts Euler coherence **`7.17×`**. | Semi-local $p$-adic coupled Connes–Moscovici vs. phase-randomized prime-orbit null at matched UV density: signed Euler coherence **`AUC = 1.0000`** (`p = 0.0007`; UV baseline `0.4792`, `<r>` baseline `0.7188`). | **Semi-Local Indefiniteness, Bombieri Swamping & Global Place-Completion Wall**: omitting ANY prime $p \in (P, e^{2L}]$ destroys Weil positivity even on-line (`-1.119` at $P=0$, `-0.4886` at $P=13$, 3–6 spurious neg eigs!) and swamps genuine `-0.2692` Bombieri off-line signals until ALL primes $p \le e^{2L}$ are completed (`-1.04e-13` on-line), enforcing $P_{\min}(T) \ge T / (2\pi e)$. |
+| **10. Function-Field RH Contrast ($\mathbb{F}_q$ vs. $\mathbb{Q}$)** (`src/campaign10_function_field_rh_contrast.mjs`) | Exact genus-1 elliptic (`6` curves) & genus-2 hyperelliptic (`6` curves) point counts over $\mathbb{F}_p, \mathbb{F}_{p^2}, \mathbb{F}_{p^3}$: Hasse–Weil/Deligne RH $|\alpha_j| = \sqrt{p}$ to **`8.88e-16`**, Grothendieck–Lefschetz integer residual **`0`**, Toeplitz–Weil exact closure at $N = 2g + 1$ (rank `2g`, Frobenius annihilator res $\le 1.73\times 10^{-15}$, alignment `1.000000000000`); exact vertical Sato–Tate $SU(2)$ census over all **`9,312`** elliptic curves over $\mathbb{F}_{97}$ (100% Hasse, $L^1$ err **`0.000062`**, **`3,622×`** closer than uniform). | 20 true Weil-RH genus-2 curves vs. 20 exact trace-matched off-circle counterfactuals (`trace err = 1.78e-15`) at fixed $N = 6$: $\lambda_{\min}(M_W^{\mathbb{F}_q}(6))$ **`AUC = 1.0000`** (`p = 0.0007`; trace baseline **`0.5000`**, margin `+0.5000`). | **$\mathbb{F}_q$-vs-$\mathbb{Q}$ Cohomological Dimension Gap**: over $\mathbb{F}_q$, $\dim H^1_{\text{ét}}(C) = 2g = O(1)$ closes Weil positivity at finite $N = 2g + 1$ with instant off-circle refutation; over $\mathbb{Q}$, $\operatorname{Spec}\mathbb{Z}$ has infinite spectral dimension ($N_{\text{RVM}}(10^6) / 4 = \mathbf{436{,}786\times}$ genus-2 $H^1_{\text{ét}}$) and lacks a 2D surface self-product $C \times_{\mathbb{F}_q} C$ with a classical Hodge Index form. |
 
 ---
 
@@ -39,14 +40,14 @@ Expected output: `12/12` unit tests `PASS` and `9/9 VERIFIED` under frozen stati
 
 ```text
 riemann-spectral-foundry/
-├── .github/workflows/verify.yml                    # Automated Node 20 & 22 CI unit + 9-campaign verification
+├── .github/workflows/verify.yml                    # Automated Node 20 & 22 CI unit + 10-campaign verification
 ├── docs/
-│   ├── THEOREMS_AND_PROOFS.md                      # 9 formal theorems, proofs, and exact certificates
+│   ├── THEOREMS_AND_PROOFS.md                      # 10 formal theorems, proofs, and exact certificates
 │   └── riemann_spectral_obstructions.tex           # Compile-ready arXiv LaTeX preprint
 ├── receipts/
 │   └── latest_verification.json                    # Frozen-referee machine verification receipt
 ├── scripts/
-│   └── run_all.mjs                                 # Executes all 9 campaigns & validates referee hash
+│   └── run_all.mjs                                 # Executes all 10 campaigns & validates referee hash
 ├── src/
 │   ├── core/
 │   │   ├── riemannSiegel.mjs                       # Exact Euler-Maclaurin + Gabcke C0/C1/C2 Riemann-Siegel engine
@@ -59,7 +60,9 @@ riemann-spectral-foundry/
 │   │   ├── prolateWeilEngine.mjs                   # Connes-Moscovici PSWFs, exact Miller Bessel Fourier, Prolate-Weil & MUSIC engine
 │   │   ├── prolateWeilEngine.test.mjs              # Deterministic node:test unit suite for PSWF & Prolate-Weil primitives
 │   │   ├── adelicSemiLocalEngine.mjs               # Semi-local adelic place decomposition, p-adic crossover & completion wall engine
-│   │   └── adelicSemiLocalEngine.test.mjs          # Deterministic node:test unit suite for semi-local adelic engine
+│   │   ├── adelicSemiLocalEngine.test.mjs          # Deterministic node:test unit suite for semi-local adelic engine
+│   │   ├── functionFieldWeilEngine.mjs             # Exact F_q Frobenius, Grothendieck-Lefschetz, Toeplitz-Weil & Sato-Tate engine
+│   │   └── functionFieldWeilEngine.test.mjs        # Deterministic node:test unit suite for function-field Weil RH primitives
 │   ├── campaign1_weil_euler_product_duality.mjs
 │   ├── campaign2_gue_chaos_and_berry_wall.mjs
 │   ├── campaign3_debruijn_newman_dyson_flow.mjs
@@ -68,7 +71,8 @@ riemann-spectral-foundry/
 │   ├── campaign6_debruijn_newman_chiral_defect.mjs
 │   ├── campaign7_weil_bombieri_connes_positivity.mjs
 │   ├── campaign8_connes_moscovici_prolate_weil.mjs
-│   └── campaign9_adelic_semilocal_trace_operator.mjs
+│   ├── campaign9_adelic_semilocal_trace_operator.mjs
+│   └── campaign10_function_field_rh_contrast.mjs
 ├── CITATION.cff
 ├── LICENSE
 ├── package.json

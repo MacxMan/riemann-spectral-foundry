@@ -1,13 +1,13 @@
 {
   "name": "riemann-spectral-foundry",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "description": "Zero-dependency computational analytic number theory & spectral obstruction foundry around the Riemann Hypothesis.",
   "type": "module",
   "engines": {
     "node": ">=18.0.0"
   },
   "scripts": {
-    "test": "node --test src/core/chiralDbnEngine.test.mjs src/core/weilQuadraticFormEngine.test.mjs src/core/prolateWeilEngine.test.mjs src/core/adelicSemiLocalEngine.test.mjs && node scripts/run_all.mjs",
+    "test": "node --test src/core/chiralDbnEngine.test.mjs src/core/weilQuadraticFormEngine.test.mjs src/core/prolateWeilEngine.test.mjs src/core/adelicSemiLocalEngine.test.mjs src/core/functionFieldWeilEngine.test.mjs && node scripts/run_all.mjs",
     "verify": "node scripts/run_all.mjs",
     "campaign1": "node src/campaign1_weil_euler_product_duality.mjs",
     "campaign2": "node src/campaign2_gue_chaos_and_berry_wall.mjs",
@@ -17,7 +17,8 @@
     "campaign6": "node src/campaign6_debruijn_newman_chiral_defect.mjs",
     "campaign7": "node src/campaign7_weil_bombieri_connes_positivity.mjs",
     "campaign8": "node src/campaign8_connes_moscovici_prolate_weil.mjs",
-    "campaign9": "node src/campaign9_adelic_semilocal_trace_operator.mjs"
+    "campaign9": "node src/campaign9_adelic_semilocal_trace_operator.mjs",
+    "campaign10": "node src/campaign10_function_field_rh_contrast.mjs"
   },
   "keywords": [
     "riemann-hypothesis",
@@ -34,6 +35,9 @@
     "connes-moscovici",
     "connes-consani",
     "adelic-semilocal",
+    "function-field-rh",
+    "frobenius-eigenvalues",
+    "sato-tate",
     "li-criterion",
     "hilbert-polya"
   ],

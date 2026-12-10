@@ -2,7 +2,7 @@
 /**
  * UNIFIED FROZEN VERIFICATION RUNNER — RIEMANN SPECTRAL OBSTRUCTION FOUNDRY.
  *
- * Executes all 9 independent analytic-number-theory & spectral-physics campaigns,
+ * Executes all 10 independent analytic-number-theory & spectral-physics campaigns,
  * verifies exact frozen referee hash consistency, writes receipts/latest_verification.json,
  * and exits non-zero if any theorem, residual, or outer-wall check fails.
  *
@@ -24,6 +24,7 @@ import { runCampaign6 } from "../src/campaign6_debruijn_newman_chiral_defect.mjs
 import { runCampaign7 } from "../src/campaign7_weil_bombieri_connes_positivity.mjs";
 import { runCampaign8 } from "../src/campaign8_connes_moscovici_prolate_weil.mjs";
 import { runCampaign9 } from "../src/campaign9_adelic_semilocal_trace_operator.mjs";
+import { runCampaign10 } from "../src/campaign10_function_field_rh_contrast.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "..");
@@ -38,7 +39,8 @@ const runners = [
   { id: "campaign6", fn: runCampaign6 },
   { id: "campaign7", fn: runCampaign7 },
   { id: "campaign8", fn: runCampaign8 },
-  { id: "campaign9", fn: runCampaign9 }
+  { id: "campaign9", fn: runCampaign9 },
+  { id: "campaign10", fn: runCampaign10 }
 ];
 
 console.log("========================================================================");
