@@ -4,12 +4,25 @@ message: "If you use this software or preprint in your research, please cite it 
 type: software
 authors:
   - alias: "macxman"
-version: "6.0.0"
-date-released: "2026-12-10"
+version: "13.0.0"
+date-released: "2026-12-11"
 license: MIT
 keywords:
   - riemann-hypothesis
   - analytic-number-theory
+  - holonomic-braid-monodromy
+  - complex-time-newman-flow
+  - guth-maynard-zero-density
+  - silent-moat-sidon
+  - rigorous-interval-arithmetic
+  - interval-taylor-models
+  - baez-duarte-criterion
+  - vasyunin-cotangent-sum
+  - polya-jensen-polynomials
+  - selberg-trace-formula
+  - schur-complement
+  - turing-method
+  - rump-cholesky-verification
   - weil-explicit-formula
   - weil-positivity
   - prolate-spheroidal-wave-functions

@@ -22,5 +22,5 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
 
-      - name: Run unit tests and full 10-campaign frozen verification suite
+      - name: Run unit tests and full 17-campaign frozen verification suite
         run: npm test

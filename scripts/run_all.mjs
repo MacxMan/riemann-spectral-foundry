@@ -2,7 +2,8 @@
 /**
  * UNIFIED FROZEN VERIFICATION RUNNER — RIEMANN SPECTRAL OBSTRUCTION FOUNDRY.
  *
- * Executes all 10 independent analytic-number-theory & spectral-physics campaigns,
+ * Executes all 17 independent analytic-number-theory, spectral-physics, and
+ * rigorous interval-certification campaigns,
  * verifies exact frozen referee hash consistency, writes receipts/latest_verification.json,
  * and exits non-zero if any theorem, residual, or outer-wall check fails.
  *
@@ -25,6 +26,13 @@ import { runCampaign7 } from "../src/campaign7_weil_bombieri_connes_positivity.m
 import { runCampaign8 } from "../src/campaign8_connes_moscovici_prolate_weil.mjs";
 import { runCampaign9 } from "../src/campaign9_adelic_semilocal_trace_operator.mjs";
 import { runCampaign10 } from "../src/campaign10_function_field_rh_contrast.mjs";
+import { runCampaign11 } from "../src/campaign11_rigorous_interval_millennium_cert.mjs";
+import { runCampaign12 } from "../src/campaign12_weil_rg_schur_and_newman_interval_barrier.mjs";
+import { runCampaign13 } from "../src/campaign13_continuum_newman_tube_and_interval_schur.mjs";
+import { runCampaign14 } from "../src/campaign14_four_front_infinity_assault.mjs";
+import { runCampaign15 } from "../src/campaign15_baez_duarte_emission_sign_assault.mjs";
+import { runCampaign16 } from "../src/campaign16_guth_maynard_connes_silent_moat.mjs";
+import { runCampaign17 } from "../src/campaign17_holonomic_braid_euler_flow.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "..");
@@ -40,7 +48,14 @@ const runners = [
   { id: "campaign7", fn: runCampaign7 },
   { id: "campaign8", fn: runCampaign8 },
   { id: "campaign9", fn: runCampaign9 },
-  { id: "campaign10", fn: runCampaign10 }
+  { id: "campaign10", fn: runCampaign10 },
+  { id: "campaign11", fn: runCampaign11 },
+  { id: "campaign12", fn: runCampaign12 },
+  { id: "campaign13", fn: runCampaign13 },
+  { id: "campaign14", fn: runCampaign14 },
+  { id: "campaign15", fn: runCampaign15 },
+  { id: "campaign16", fn: runCampaign16 },
+  { id: "campaign17", fn: runCampaign17 }
 ];
 
 console.log("========================================================================");

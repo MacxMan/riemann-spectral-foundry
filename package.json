@@ -1,13 +1,13 @@
 {
   "name": "riemann-spectral-foundry",
-  "version": "6.0.0",
-  "description": "Zero-dependency computational analytic number theory & spectral obstruction foundry around the Riemann Hypothesis.",
+  "version": "13.0.0",
+  "description": "Zero-dependency computational analytic number theory, rigorous interval certification, & spectral obstruction foundry around the Riemann Hypothesis.",
   "type": "module",
   "engines": {
     "node": ">=18.0.0"
   },
   "scripts": {
-    "test": "node --test src/core/chiralDbnEngine.test.mjs src/core/weilQuadraticFormEngine.test.mjs src/core/prolateWeilEngine.test.mjs src/core/adelicSemiLocalEngine.test.mjs src/core/functionFieldWeilEngine.test.mjs && node scripts/run_all.mjs",
+    "test": "node --test src/core/chiralDbnEngine.test.mjs src/core/weilQuadraticFormEngine.test.mjs src/core/prolateWeilEngine.test.mjs src/core/adelicSemiLocalEngine.test.mjs src/core/functionFieldWeilEngine.test.mjs src/core/rigorousIntervalCertEngine.test.mjs src/core/weilSchurAndNewmanIntervalEngine.test.mjs src/core/continuumNewmanAndIntervalSchurEngine.test.mjs src/core/fourFrontInfinityEngine.test.mjs src/core/baezDuarteVasyuninEngine.test.mjs src/core/guthMaynardSilentMoatEngine.test.mjs src/core/holonomicComplexTimeEngine.test.mjs && node scripts/run_all.mjs",
     "verify": "node scripts/run_all.mjs",
     "campaign1": "node src/campaign1_weil_euler_product_duality.mjs",
     "campaign2": "node src/campaign2_gue_chaos_and_berry_wall.mjs",
@@ -18,7 +18,14 @@
     "campaign7": "node src/campaign7_weil_bombieri_connes_positivity.mjs",
     "campaign8": "node src/campaign8_connes_moscovici_prolate_weil.mjs",
     "campaign9": "node src/campaign9_adelic_semilocal_trace_operator.mjs",
-    "campaign10": "node src/campaign10_function_field_rh_contrast.mjs"
+    "campaign10": "node src/campaign10_function_field_rh_contrast.mjs",
+    "campaign11": "node src/campaign11_rigorous_interval_millennium_cert.mjs",
+    "campaign12": "node src/campaign12_weil_rg_schur_and_newman_interval_barrier.mjs",
+    "campaign13": "node src/campaign13_continuum_newman_tube_and_interval_schur.mjs",
+    "campaign14": "node src/campaign14_four_front_infinity_assault.mjs",
+    "campaign15": "node src/campaign15_baez_duarte_emission_sign_assault.mjs",
+    "campaign16": "node src/campaign16_guth_maynard_connes_silent_moat.mjs",
+    "campaign17": "node src/campaign17_holonomic_braid_euler_flow.mjs"
   },
   "keywords": [
     "riemann-hypothesis",
